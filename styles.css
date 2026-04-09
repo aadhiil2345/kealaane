@@ -1,0 +1,392 @@
+/* styles.css */
+body {
+    margin: 0;
+    font-family: 'Righteous', cursive;
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+    background: linear-gradient(180deg, #fff 0%, #fff7ec 100%);
+    background-image:
+        radial-gradient(circle at 20% 18%, rgba(255, 137, 0, 0.18), transparent 16%),
+        radial-gradient(circle at 70% 12%, rgba(255, 180, 62, 0.16), transparent 14%),
+        radial-gradient(circle at 30% 72%, rgba(255, 212, 122, 0.14), transparent 14%),
+        radial-gradient(circle at 85% 60%, rgba(255, 156, 39, 0.10), transparent 14%);
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 10;
+    padding: 10px;
+}
+
+.keal-icon {
+    font-size: 2em;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2f1f00;
+    text-align: center;
+    scroll-snap-align: start;
+    overflow: hidden;
+    background: linear-gradient(180deg, #fff7e6 0%, #ffd7a6 100%);
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(255, 165, 0, 0.22), transparent 14%),
+        radial-gradient(circle at 80% 25%, rgba(255, 175, 64, 0.20), transparent 16%),
+        radial-gradient(circle at 45% 70%, rgba(255, 220, 130, 0.16), transparent 18%),
+        radial-gradient(circle at 20% 55%, rgba(255, 255, 255, 0.8), transparent 16%);
+    pointer-events: none;
+}
+
+.hero-content h1 {
+    font-size: 4em;
+    margin: 0;
+}
+
+.hero-content p {
+    font-size: 1.5em;
+}
+
+.can-gif {
+    width: 200px;
+    height: auto;
+    margin-top: 20px;
+}
+
+.flavor {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    scroll-snap-align: start;
+}
+
+.lemon {
+    background: linear-gradient(45deg, #ffff00, #ffeb3b);
+}
+
+.pineapple {
+    background: linear-gradient(45deg, #ff9800, #ffc107);
+}
+
+.orange {
+    background: linear-gradient(45deg, #ff5722, #ff9800);
+}
+
+.mango {
+    background: linear-gradient(45deg, #ffeb3b, #ff9800);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.can-design {
+    flex: 1 1 320px;
+    text-align: center;
+}
+
+.can {
+    width: 180px;
+    height: 360px;
+    border-radius: 24px;
+    position: relative;
+    margin: 0 auto;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+    background: linear-gradient(180deg, #f6f6f6 0%, #d9d9d9 18%, #f4f4f4 40%, #e1e1e1 70%, #f7f7f7 100%);
+    border: 1px solid rgba(255,255,255,0.35);
+    color: #111;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.1em;
+    font-weight: bold;
+    overflow: hidden;
+}
+
+.can::before {
+    content: '';
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    width: 140%;
+    height: 24px;
+    border-radius: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(180deg, #d7d7d7 0%, #b5b5b5 100%);
+    box-shadow: inset 0 2px 6px rgba(255,255,255,0.7);
+}
+
+.can::after {
+    content: '';
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    width: 130%;
+    height: 20px;
+    border-radius: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(180deg, #b5b5b5 0%, #d7d7d7 100%);
+}
+
+.can-badge {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.75);
+    color: #fff;
+    padding: 6px 16px;
+    border-radius: 999px;
+    font-size: 0.8em;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.can-label {
+    margin-top: 90px;
+    margin-bottom: 10px;
+    font-size: 1.6em;
+    letter-spacing: 0.08em;
+}
+
+.can-size {
+    font-size: 0.75em;
+    opacity: 0.8;
+}
+
+.metal-can {
+    background: linear-gradient(180deg, #f4f4f4 0%, #d6d6d6 20%, #f1f1f1 45%, #d9d9d9 75%, #f7f7f7 100%);
+    color: #111;
+}
+
+.metal-can.lemon-can {
+    background-image:
+        linear-gradient(180deg, rgba(255,255,255,0.25), transparent 20%),
+        linear-gradient(60deg, rgba(255,255,0,0.16), transparent 20%, transparent 80%, rgba(255,255,255,0.08)),
+        linear-gradient(180deg, #f9f07f 0%, #f4df30 100%);
+}
+
+.metal-can.pineapple-can {
+    background-image:
+        linear-gradient(180deg, rgba(255,255,255,0.24), transparent 20%),
+        linear-gradient(90deg, rgba(255,204,102,0.2), transparent 25%, transparent 75%, rgba(255,255,255,0.08)),
+        linear-gradient(180deg, #ffcc66 0%, #ffd966 100%);
+}
+
+.metal-can.orange-can {
+    background-image:
+        linear-gradient(180deg, rgba(255,255,255,0.2), transparent 20%),
+        linear-gradient(90deg, rgba(255,135,0,0.18), transparent 35%, transparent 65%, rgba(255,255,255,0.06)),
+        linear-gradient(180deg, #ff9b47 0%, #ffac34 100%);
+}
+
+.metal-can.mango-can {
+    background-image:
+        linear-gradient(180deg, rgba(255,255,255,0.2), transparent 15%),
+        linear-gradient(60deg, rgba(255,187,51,0.15), transparent 25%, transparent 75%, rgba(255,255,255,0.08)),
+        linear-gradient(180deg, #ffd966 0%, #ffb84d 100%);
+}
+
+.metal-can.lemon-can,
+.metal-can.pineapple-can,
+.metal-can.orange-can,
+.metal-can.mango-can {
+    color: #111;
+}
+
+.metal-can::after,
+.metal-can::before {
+    background: linear-gradient(180deg, #d7d7d7 0%, #b5b5b5 100%);
+}
+
+.flavor-info {
+    flex: 1;
+    text-align: center;
+    color: #000;
+}
+
+.flavor-info h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.flavor-info p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.buy-details {
+    margin-top: 20px;
+}
+
+button {
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #333;
+}
+
+
+.about {
+    height: 100vh;
+    background: linear-gradient(45deg, #4caf50, #81c784);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    scroll-snap-align: start;
+    color: #fff;
+}
+
+.about .container {
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 1.2em;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact {
+    height: 100vh;
+    background: linear-gradient(45deg, #2196f3, #64b5f6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    scroll-snap-align: start;
+    color: #fff;
+}
+
+.contact .container {
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+@media (max-width: 900px) {
+    .hero-content h1 {
+        font-size: 3em;
+    }
+
+    .hero-content p {
+        font-size: 1.2em;
+        padding: 0 20px;
+    }
+
+    .container {
+        width: 95%;
+        gap: 20px;
+    }
+
+    .flavor {
+        padding: 30px 0;
+    }
+
+    .can {
+        width: 170px;
+        height: 340px;
+    }
+
+    .flavor-info {
+        flex: 1 1 320px;
+        min-width: 280px;
+    }
+}
+
+@media (max-width: 650px) {
+    header {
+        padding: 12px 16px;
+    }
+
+    .keal-icon {
+        font-size: 1.6em;
+    }
+
+    .hero {
+        padding-top: 70px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.4em;
+    }
+
+    .hero-content p {
+        font-size: 1.1em;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .can-design,
+    .flavor-info {
+        width: 100%;
+        text-align: center;
+    }
+
+    .can {
+        width: 160px;
+        height: 310px;
+    }
+
+    .flavor-info h2 {
+        font-size: 2.2em;
+    }
+
+    .flavor-info p,
+    .contact p,
+    .about p {
+        font-size: 1em;
+        padding: 0 10px;
+    }
+
+    button {
+        width: 100%;
+        max-width: 260px;
+    }
+}
